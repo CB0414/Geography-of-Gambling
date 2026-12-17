@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geography of Online Gambling | Case Study</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0d0d0d; color: #f5f5f5; line-height: 1.5; }
+  header { background: #1a0a0a; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #c9a227; position: sticky; top: 0; z-index: 100; }
+  .logo { font-size: 1.3rem; font-weight: 700; color: #c9a227; letter-spacing: 0.5px; }
+  nav a { color: #d4d4d4; text-decoration: none; margin-left: 1.5rem; font-size: 0.9rem; }
+  nav a:hover { color: #c9a227; }
+  .hero { background: linear-gradient(135deg, #1a0a0a 0%, #2d1515 50%, #1a0a0a 100%); padding: 2.5rem 2rem; text-align: center; border-bottom: 1px solid #3d1f1f; }
+  .hero h1 { font-size: 2.1rem; margin-bottom: 0.5rem; color: #c9a227; }
+  .hero p { color: #d4d4d4; max-width: 720px; margin: 0 auto; }
+  .stats-bar { background: #1a0a0a; padding: 1.25rem 2rem; display: flex; justify-content: center; gap: 2.5rem; flex-wrap: wrap; border-bottom: 1px solid #3d1f1f; }
+  .stat { text-align: center; }
+  .stat .number { font-size: 1.4rem; font-weight: 700; color: #c9a227; }
+  .stat .label { font-size: 0.75rem; color: #a3a3a3; }
+  .section { padding: 2rem; max-width: 1100px; margin: 0 auto; }
+  .section h2 { font-size: 1.45rem; margin-bottom: 1rem; color: #c9a227; border-bottom: 1px solid #3d1f1f; padding-bottom: 0.4rem; }
+  .geo-box { background: #1a1212; border-radius: 8px; padding: 1.25rem; margin-bottom: 1rem; border-left: 4px solid #b91c1c; }
+  .geo-box h3 { font-size: 1.05rem; margin-bottom: 0.5rem; color: #f5f5f5; }
+  .geo-box p { color: #d4d4d4; font-size: 0.92rem; margin-bottom: 0.4rem; }
+  .games-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+  .game-card { background: #1a1212; border-radius: 10px; padding: 1.25rem; border: 1px solid #3d1f1f; }
+  .game-card h3 { margin-bottom: 0.5rem; color: #c9a227; }
+  .odds-display { font-size: 1.3rem; font-weight: 700; color: #c9a227; margin: 0.5rem 0; }
+  .prob { font-size: 0.85rem; color: #f87171; margin-bottom: 0.5rem; }
+  button { background: #b91c1c; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 5px; font-weight: 600; cursor: pointer; margin-top: 0.5rem; margin-right: 0.4rem; }
+  button:hover { background: #991b1b; }
+  .result { margin-top: 0.75rem; padding: 0.75rem; background: #0d0d0d; border-radius: 6px; font-size: 0.85rem; display: none; border: 1px solid #3d1f1f; }
+  .result.show { display: block; }
+  .addiction-note { background: #450a0a; color: #fecaca; padding: 0.75rem; border-radius: 6px; margin-top: 0.75rem; font-size: 0.8rem; border: 1px solid #7f1d1d; }
+  .cards { font-size: 1.1rem; letter-spacing: 2px; margin: 0.5rem 0; color: #f5f5f5; }
+
+  details { background: #1a1212; border-radius: 8px; margin-bottom: 1rem; border-left: 4px solid #b91c1c; }
+  details summary { padding: 1rem 1.25rem; cursor: pointer; font-weight: 600; color: #f5f5f5; list-style: none; }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after { content: " ▾"; color: #c9a227; float: right; }
+  details[open] summary::after { content: " ▴"; }
+  details .content { padding: 0 1.25rem 1.25rem; }
+  details.gold { border-left-color: #c9a227; }
+  footer { background: #1a0a0a; padding: 1.5rem; text-align: center; color: #a3a3a3; font-size: 0.8rem; border-top: 2px solid #c9a227; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Geography of Online Gambling</div>
+  <nav>
+    <a href="#geo">Geography</a>
+    <a href="#financial">Financials</a>
+    <a href="#employment">Employment</a>
+    <a href="#interactive">Interactive Games</a>
+    <a href="#context">Addiction Risk</a>
+    <a href="#limitations">Limitations</a>
+    <a href="#personal">Personal</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Geography of Online Gambling</h1>
+  <p>A multimedia essay examining how political geography, economic conditions, and cultural environments interact to shape access to and risk from online sports betting and casino games in the United States.</p>
+</div>
+
+<div class="section" style="padding-top: 1.5rem; padding-bottom: 0.5rem;">
+  <details class="gold">
+    <summary>About This Project</summary>
+    <div class="content">
+      <p>This site functions as a multimedia essay on the geography of online gambling. Legalization is uneven across states, creating different levels of access. At the same time, economic pressures—especially underemployment among recent college graduates—and constant cultural exposure through ads and social media lower the friction of participation. The interactive elements below let you see the actual probabilities and house edge, connecting the spatial and economic context to the mechanics that can encourage continued play.</p>
+    </div>
+  </details>
+</div>
+
+<div class="stats-bar">
+  <div class="stat">
+    <div class="number">$16.96B</div>
+    <div class="label">US Sports Betting Revenue (2025)</div>
+  </div>
+  <div class="stat">
+    <div class="number">96.5%</div>
+    <div class="label">Of betting now online</div>
+  </div>
+  <div class="stat">
+    <div class="number">42.5%</div>
+    <div class="label">Recent grads underemployed</div>
+  </div>
+  <div class="stat">
+    <div class="number">$60k</div>
+    <div class="label">Median recent-grad earnings</div>
+  </div>
+</div>
+
+<div class="section" id="geo">
+  <h2>Geographic & Contextual Factors</h2>
+
+  <div style="background: #1a1212; border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; border: 1px solid #3d1f1f;">
+    <h3 style="color: #c9a227; margin-bottom: 0.75rem;">Check a State</h3>
+    <p style="color: #a3a3a3; font-size: 0.9rem; margin-bottom: 0.75rem;">Type a state name to see if online sports betting is legal and when it launched.</p>
+    <input type="text" id="stateInput" placeholder="e.g. New York, Texas, California" style="width: 100%; max-width: 400px; padding: 0.6rem; border-radius: 5px; border: 1px solid #3d1f1f; background: #0d0d0d; color: #f5f5f5; font-size: 1rem;">
+    <button onclick="lookupState()" style="margin-left: 0.5rem;">Check</button>
+    <div id="stateResult" style="margin-top: 1rem; padding: 1rem; background: #0d0d0d; border-radius: 6px; display: none;"></div>
+  </div>
+
+
+  
+  <details>
+    <summary>Political Geography — Uneven Legalization</summary>
+    <div class="content">
+      <p>Mobile sports betting is fully legal and heavily marketed in states like New York, New Jersey, Pennsylvania, and Illinois. In others it remains restricted or limited to in-person only. Living in a high-access state removes the need to travel and puts a sportsbook in every pocket.</p>
+      <p>State tax rates and advertising rules also differ, which affects how aggressively operators promote and how visible the activity becomes in daily life.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Economic Geography — Where Pressure Meets Access</summary>
+    <div class="content">
+      <p>High-cost coastal cities and regions with large numbers of recent graduates often combine elevated living expenses with competitive entry-level job markets. When expected career trajectories stall, low-friction digital options framed as skill or entertainment become more salient.</p>
+      <p>The money extracted by sportsbooks is concentrated among a few large operators, while losses are spread across millions of users in many different places.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Cultural Geography — The New Environment</summary>
+    <div class="content">
+      <p>Stadiums, broadcasts, social media feeds, and peer groups now function as the surrounding “environment.” Constant ads, influencer codes, and normalized parlays shape what feels ordinary. In places with heavy sports culture, this exposure is higher.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Possibilism</summary>
+    <div class="content">
+      <p>Location and economic conditions do not determine outcomes, but they change the probabilities. Easy legal access + financial stress + cultural normalization raises the chance someone starts and continues. People still make choices; the environment just makes some choices easier and more frequent.</p>
+    </div>
+  </details>
+</div>
+
+<div class="section" id="financial">
+  <h2>Financial Implications of Betting</h2>
+  <details>
+    <summary>Average Bet Size and Spending</summary>
+    <div class="content">
+      <p><strong>Median bet size:</strong> around $5 (FanDuel data). Same-game parlays average higher, roughly $14.</p>
+      <p><strong>Monthly spend:</strong> The median sports bettor spends about $63 per month on gambling. Most people bet infrequently — the majority wager once a month or less.</p>
+      <p><strong>Yearly spend:</strong> Surveys of sports bettors show a wide range. One 2025 survey found an average of about $3,284 spent on gambling in the prior year, but the median was much lower at $750. Averages are pulled up by a smaller group of heavier bettors.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How Much People Actually Lose</summary>
+    <div class="content">
+      <p>Sportsbooks keep roughly 9–10% of the money wagered (the “hold”). In 2025, commercial sportsbooks took in about $167 billion in bets and kept roughly $17 billion in revenue.</p>
+      <p>That means the average dollar wagered loses about 10 cents over time. For a typical recreational bettor putting a few hundred dollars a year into the apps, annual losses are often in the low hundreds. Heavier users lose more.</p>
+      <p>Losses are not evenly distributed. A minority of frequent or higher-volume bettors account for a large share of total operator revenue.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Why the Numbers Matter Geographically</summary>
+    <div class="content">
+      <p>In states with easy mobile access, these small, frequent bets become low-friction. Combined with economic pressure (underemployment, high living costs), the cumulative effect can be meaningful for some households even if individual bets look small.</p>
+      <p>The money stays concentrated with a few large operators while the losses are spread across users in many different places.</p>
+    </div>
+  </details>
+</div>
+
+<div class="section" id="employment">
+  <h2>Employment & Income Context</h2>
+  <details>
+    <summary>Recent College Graduates (ages 22–27)</summary>
+    <div class="content">
+      <p><strong>42.5%</strong> underemployment — working in jobs that typically do not require a bachelor’s degree. Highest rate since 2020 (NY Fed, Q3 2026).</p>
+      <p><strong>5.2%</strong> unemployment rate for the same group.</p>
+      <p><strong>~$60,000</strong> median earnings for full-time recent graduates (NY Fed, 2025 figures). This is higher than non-graduates of the same age, but many in the underemployed group earn less than the median because they are in non-college jobs.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Broader Earnings Context</summary>
+    <div class="content">
+      <p>Full-time workers with a bachelor’s degree have substantially higher median earnings than those with only a high school diploma. However, the gap narrows or disappears for graduates stuck in jobs that do not use the degree. Underemployment is sticky: a large share of people who start underemployed remain so years later.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Why This Matters for Gambling</summary>
+    <div class="content">
+      <p>When expected income from traditional paths is delayed or lower than anticipated, the opportunity cost of time spent on betting apps falls. Apps that emphasize sports knowledge, quick parlays, or “beating the books” can feel like a rational side activity rather than pure entertainment — even though the house edge remains.</p>
+      <p>Geographic variation in cost of living and local job markets can amplify this effect in certain cities and regions.</p>
+    </div>
+  </details>
+</div>
+
+<div class="section" id="interactive">
+  <h2>Interactive Games — See the Actual Odds</h2>
+  <p style="color:#a3a3a3; margin-bottom:1rem;">Simulated but realistic. Click to play and compare short-term results with the long-term house edge.</p>
+  <div class="games-grid">
+    <div class="game-card">
+      <h3>NFL Moneyline</h3>
+      <div class="odds-display">-110</div>
+      <div class="prob">Implied win probability: ~52.4%<br>You need better than that to break even.</div>
+      <button onclick="simulateBet('nfl')">Place $10 Bet</button>
+      <div class="result" id="nfl-result"></div>
+    </div>
+    <div class="game-card">
+      <h3>Same-Game Parlay</h3>
+      <div class="odds-display">+450</div>
+      <div class="prob">Implied probability: ~18%</div>
+      <button onclick="simulateBet('parlay')">Place $10 Bet</button>
+      <div class="result" id="parlay-result"></div>
+    </div>
+    <div class="game-card">
+      <h3>Blackjack</h3>
+      <div class="odds-display">House edge ~0.5%</div>
+      <div class="prob">With perfect basic strategy. Most players face a higher edge.</div>
+      <div class="cards" id="bj-cards">Your hand: — &nbsp; Dealer: —</div>
+      <button onclick="playBlackjack()">Deal Hand</button>
+      <div class="result" id="bj-result"></div>
+    </div>
+    <div class="game-card">
+      <h3>Roulette (European)</h3>
+      <div class="odds-display">House edge 2.7%</div>
+      <div class="prob">Single number pays 35:1 (true odds ~36:1)</div>
+      <button onclick="spinRoulette('red')">Bet Red</button>
+      <button onclick="spinRoulette('number')">Bet Single #</button>
+      <div class="result" id="roulette-result"></div>
+    </div>
+    <div class="game-card">
+      <h3>Slot Spin</h3>
+      <div class="odds-display">RTP ~96%</div>
+      <div class="prob">Long-term: lose ~4¢ per $1 spun</div>
+      <button onclick="simulateBet('slot')">Spin $10</button>
+      <div class="result" id="slot-result"></div>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="context">
+  <h2>How the Odds Connect to Addiction Risk</h2>
+  <details>
+    <summary>Near-Misses and Variable Rewards</summary>
+    <div class="content">
+      <p>Most outcomes lose, but occasional wins (especially parlays or single roulette numbers) produce strong responses. Near-wins are processed similarly, encouraging another attempt.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Low Friction + Always Available</summary>
+    <div class="content">
+      <p>No travel, no cash, no closing hours. Push notifications and constantly updating odds create an environment built for repeated play.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Economic + Geographic Context</summary>
+    <div class="content">
+      <p>Elevated underemployment, uneven legal access, and heavy cultural exposure combine to lower barriers. People still choose, but the surrounding conditions make continued engagement more likely for some groups in some places.</p>
+    </div>
+  </details>
+</div>
+
+<div class="section" id="limitations">
+  <h2>Limitations</h2>
+  <details>
+    <summary>What This Project Does Not Capture</summary>
+    <div class="content">
+      <p>The odds shown here are simulated for illustration. Real sportsbooks adjust lines continuously, and individual results vary widely in the short term.</p>
+      <p>Addiction risk is more complex than house edge alone. Personal history, mental health, social environment, and other factors all play roles that a simple interactive demo cannot fully represent.</p>
+      <p>Legalization status and advertising rules change. The map and state examples reflect conditions around late 2026 and may shift.</p>
+      <p>Underemployment statistics describe broad patterns. They do not mean every recent graduate faces the same pressures or responds to gambling apps the same way.</p>
+    </div>
+  </details>
+</div>
+
+<div class="section" id="personal">
+  <h2>Why This Matters to Me</h2>
+  <details class="gold">
+    <summary>Personal Connection</summary>
+    <div class="content">
+      <p>I’m underemployed myself. I coach in the evenings and run a small volleyball business on the side. The numbers in the employment section aren’t abstract to me — a lot of people my age are in similar situations where the work available doesn’t fully match what we trained for or expected.</p>
+      <p>The kids I coach aren’t dealing with the job market yet. Most of them are still focused on getting into college. But they already see the same apps, ads, and normalized betting culture that surround a lot of young adults. Online gambling is legal and heavily pushed in places like New York, available constantly on a phone, and often presented as entertainment or skill.</p>
+      <p>Looking at it geographically helped me connect the legal access, the economic pressure a lot of us feel, and the cultural environment that makes it feel ordinary. This project is my way of tying those observations to the ideas from class.</p>
+    </div>
+  </details>
+</div>
+
+<footer>
+  Fictional educational site for a Geography class project (multimedia essay). No real betting occurs.<br><br>
+  <strong>Sources:</strong> American Gaming Association (2025 commercial gaming revenue); Federal Reserve Bank of New York, Labor Market for Recent College Graduates (Q3 2026 underemployment/unemployment; 2025 median earnings); state gaming commission reports for legalization status.
+</footer>
+
+<script>
+function simulateBet(type) {
+  const results = {
+    nfl: { winChance: 0.476, msg: "Roughly 47.6% chance to win. Over many bets the house keeps about 4.5%." },
+    parlay: { winChance: 0.16, msg: "Only ~16-18% chance. Large payouts are infrequent; most parlays lose." },
+    slot: { winChance: 0.28, msg: "High short-term variance. Long-term RTP means an average loss of ~4% per spin." }
+  };
+  const r = results[type];
+  const won = Math.random() < r.winChance;
+  const el = document.getElementById(type + '-result');
+  el.innerHTML = (won ? "<strong style='color:#c9a227'>You won this round.</strong><br>" : "<strong style='color:#f87171'>You lost this round.</strong><br>") + r.msg +
+    "<div class='addiction-note'>Occasional wins and near-misses are a core reason people keep playing even when the long-term expectation is negative.</div>";
+  el.classList.add('show');
+}
+
+function playBlackjack() {
+  const cards = ['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
+  const player = [cards[Math.floor(Math.random()*13)], cards[Math.floor(Math.random()*13)]];
+  const dealer = [cards[Math.floor(Math.random()*13)], cards[Math.floor(Math.random()*13)]];
+  document.getElementById('bj-cards').innerHTML = `Your hand: ${player.join(' ')} &nbsp; Dealer: ${dealer[0]} ?`;
+  const win = Math.random() < 0.48;
+  const el = document.getElementById('bj-result');
+  el.innerHTML = (win ? "<strong style='color:#c9a227'>You won the hand.</strong>" : "<strong style='color:#f87171'>Dealer won.</strong>") +
+    "<br>Even with perfect basic strategy the house edge is ~0.5%. Most casual players face a higher edge." +
+    "<div class='addiction-note'>Fast hands and frequent decisions make it easy to play many rounds quickly.</div>";
+  el.classList.add('show');
+}
+
+function spinRoulette(betType) {
+  const spin = Math.floor(Math.random() * 37);
+  const isRed = [1,3,5,7,9,12,14,16,18,19,21,23,25,27,30,32,34,36].includes(spin);
+  let won = false;
+  let msg = `Ball landed on ${spin}. `;
+  if (betType === 'red') {
+    won = isRed;
+    msg += won ? "Red wins (pays 1:1)." : "Black or zero — you lose.";
+  } else {
+    won = Math.random() < 0.027;
+    msg += won ? "Single number hit! Pays 35:1." : "Single number missed (true probability ~2.7%).";
+  }
+  const el = document.getElementById('roulette-result');
+  el.innerHTML = (won ? "<strong style='color:#c9a227'>" : "<strong style='color:#f87171'>") + msg + "</strong>" +
+    "<br>European roulette house edge is 2.7% on almost every bet." +
+    "<div class='addiction-note'>The possibility of a big single-number payout keeps people spinning despite the steady edge.</div>";
+  el.classList.add('show');
+}
+
+const stateData = {
+  "alabama": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "alaska": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "arizona": { legal: true, launched: "September 2021", note: "Online and retail available." },
+  "arkansas": { legal: true, launched: "March 2022 (online)", note: "Retail earlier; online later." },
+  "california": { legal: false, launched: "N/A", note: "No legal sports betting. Ballot measures have failed." },
+  "colorado": { legal: true, launched: "May 2020", note: "Online and retail." },
+  "connecticut": { legal: true, launched: "October 2021", note: "Online and retail." },
+  "delaware": { legal: true, launched: "January 2024 (full online)", note: "Earlier limited options; full market later." },
+  "florida": { legal: true, launched: "November 2023", note: "Tribal compact (Hard Rock)." },
+  "georgia": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "hawaii": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "idaho": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "illinois": { legal: true, launched: "March 2022 (mobile)", note: "Large market." },
+  "indiana": { legal: true, launched: "October 2019", note: "One of the earlier Midwest markets." },
+  "iowa": { legal: true, launched: "August 2019", note: "Online and retail." },
+  "kansas": { legal: true, launched: "September 2022", note: "Online and retail." },
+  "kentucky": { legal: true, launched: "September 2023", note: "Online and retail." },
+  "louisiana": { legal: true, launched: "January 2022 (online)", note: "Parish-by-parish earlier in some areas." },
+  "maine": { legal: true, launched: "November 2023", note: "Online available." },
+  "maryland": { legal: true, launched: "November 2022", note: "Online and retail." },
+  "massachusetts": { legal: true, launched: "March 2023", note: "Online and retail." },
+  "michigan": { legal: true, launched: "January 2021", note: "Online sports and casino." },
+  "minnesota": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "mississippi": { legal: false, launched: "N/A (retail only)", note: "Retail/tribal only; no statewide online." },
+  "missouri": { legal: true, launched: "December 2025", note: "Most recent full statewide launch." },
+  "montana": { legal: false, launched: "N/A (limited)", note: "Limited lottery/terminal options; no full online." },
+  "nebraska": { legal: false, launched: "N/A (retail only)", note: "Retail only." },
+  "nevada": { legal: true, launched: "Long-standing", note: "Historic hub; mobile available in-state." },
+  "new hampshire": { legal: true, launched: "December 2019", note: "Online available." },
+  "new jersey": { legal: true, launched: "August 2018", note: "One of the first after PASPA." },
+  "new mexico": { legal: false, launched: "N/A (tribal)", note: "Tribal only; no statewide online." },
+  "new york": { legal: true, launched: "January 2022", note: "One of the largest markets." },
+  "north carolina": { legal: true, launched: "March 2024", note: "Online and retail." },
+  "north dakota": { legal: false, launched: "N/A (tribal)", note: "Tribal only." },
+  "ohio": { legal: true, launched: "January 2023", note: "Online and retail." },
+  "oklahoma": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "oregon": { legal: true, launched: "October 2019", note: "Online available." },
+  "pennsylvania": { legal: true, launched: "May 2019", note: "High tax rate." },
+  "rhode island": { legal: true, launched: "September 2019", note: "Online available." },
+  "south carolina": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "south dakota": { legal: false, launched: "N/A (limited)", note: "Limited retail; no full online." },
+  "tennessee": { legal: true, launched: "November 2020", note: "Online-only market." },
+  "texas": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "utah": { legal: false, launched: "N/A", note: "No legal sports betting." },
+  "vermont": { legal: true, launched: "January 2024", note: "Online-only market." },
+  "virginia": { legal: true, launched: "January 2021", note: "Online and retail." },
+  "washington": { legal: false, launched: "N/A (tribal)", note: "Tribal only; no full statewide online." },
+  "west virginia": { legal: true, launched: "August 2018", note: "One of the earliest." },
+  "wisconsin": { legal: false, launched: "N/A (pending)", note: "Online authorized April 2026; launch pending." },
+  "wyoming": { legal: true, launched: "September 2021", note: "Online available." }
+};
+
+function lookupState() {
+  const input = document.getElementById("stateInput").value.trim().toLowerCase();
+  const result = document.getElementById("stateResult");
+  if (!input) {
+    result.style.display = "none";
+    return;
+  }
+  const data = stateData[input];
+  if (data) {
+    result.innerHTML = `<strong style="color: #c9a227;">${input.replace(/\b\w/g, l => l.toUpperCase())}</strong><br>` +
+      (data.legal ? `<span style="color: #22c55e;">Online sports betting is legal.</span><br>Launched: ${data.launched}` : `<span style="color: #f87171;">Online sports betting is not legal.</span>`) +
+      `<br><span style="color: #a3a3a3; font-size: 0.9rem;">${data.note}</span>`;
+    result.style.display = "block";
+  } else {
+    result.innerHTML = `<span style="color: #f87171;">State not found in this demo.</span><br><span style="color: #a3a3a3; font-size: 0.85rem;">Try a major state (New York, California, Texas, Florida, etc.). Status reflects approximate conditions as of late 2026.</span>`;
+    result.style.display = "block";
+  }
+}
+
+document.getElementById("stateInput").addEventListener("keypress", function(e) {
+  if (e.key === "Enter") lookupState();
+});
+
+</script>
+</body>
+</html>
